@@ -117,6 +117,11 @@ export default function SlideProjects() {
           </div>
         ))}
       </div>
+
+      {/* Disclaimer */}
+      <p className="mt-16 text-center font-kr text-[16px] text-[#a39c9d]">
+        본 포트폴리오 다수의 이미지는 ChatGPT 혹은 Midjourney로 제작되었습니다.
+      </p>
     </div>
   );
 }
