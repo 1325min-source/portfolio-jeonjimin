@@ -44,9 +44,9 @@ const projects: Project[] = [
 
 export default function SlideProjects() {
   return (
-    <div className="relative w-[1920px] h-[1080px] bg-[#f8f8f7] overflow-hidden px-[120px] py-[123px]">
+    <div className="relative w-[1920px] h-[1080px] bg-[#f8f8f7] overflow-hidden px-[120px] py-[80px]">
       {/* Title — Project with two dots above the "P" and (3) superscript */}
-      <div className="flex items-start mb-[80px]">
+      <div className="flex items-start mb-[60px]">
         <div className="relative">
           {/* Two dots above the "P" — horizontal pair like i-dots */}
           <div className="absolute left-[8px] top-[-14px] flex gap-[4px]">
@@ -119,7 +119,7 @@ export default function SlideProjects() {
       </div>
 
       {/* Disclaimer */}
-      <p className="mt-16 text-center font-kr text-[16px] text-[#a39c9d]">
+      <p className="mt-4 text-center font-kr text-[16px] text-[#a39c9d]">
         본 포트폴리오 다수의 이미지는 ChatGPT 혹은 Midjourney로 제작되었습니다.
       </p>
     </div>
