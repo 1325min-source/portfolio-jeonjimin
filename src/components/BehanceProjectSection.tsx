@@ -6,13 +6,15 @@ export default function BehanceProjectSection({ project }: Props) {
   return (
     <section id={project.id} className="w-full bg-[#f8f8f7]">
       {/* Overview image (from Figma) — replaces text header */}
-      <div className="max-w-[1200px] mx-auto">
-        <img
-          src={`${project.overviewImage}?v=2`}
-          alt={`${project.title} — overview`}
-          className="w-full h-auto block"
-        />
-      </div>
+      {project.overviewImage && (
+        <div className="max-w-[1200px] mx-auto">
+          <img
+            src={`${project.overviewImage}?v=2`}
+            alt={`${project.title} — overview`}
+            className="w-full h-auto block"
+          />
+        </div>
+      )}
 
       {/* Modules — constrained width, no gap between them */}
       <div className="max-w-[1200px] mx-auto flex flex-col">

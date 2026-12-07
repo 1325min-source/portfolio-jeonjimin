@@ -10,7 +10,7 @@ export type BehanceProject = {
   descriptionEn: string;
   modules: ProjectModule[];
   url: string;
-  overviewImage: string;
+  overviewImage?: string;
 };
 
 // Helper for image URLs (max_3840_webp for high resolution)
@@ -30,7 +30,6 @@ export const behanceProjects: BehanceProject[] = [
     descriptionEn:
       "Neoul is a casual accessory brand that translates the mood of the sea into sensory, refined design. Named after \"Neoul,\" the Korean word for the sea's rolling swell, it offers jewelry and lifestyle objects made with pearls, shells and silver. With calm silver tones and flowing curves, its designs aim to feel dreamy yet light and easy to enjoy.",
     url: "https://www.behance.net/gallery/259168205/Neoulcasual-accessory-brand",
-    overviewImage: "/images/overview-neoul.png",
     modules: [
       img("b3c990259168205.6b16ce99d7057.png"),
       img("b38249259168205.6b16ce99d308a.png"),
