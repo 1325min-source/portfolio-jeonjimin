@@ -106,7 +106,6 @@ export const behanceProjects: BehanceProject[] = [
     descriptionEn:
       "BIMO is an interactive storybook service in which a child's drawings grow — with AI — into characters and stories.",
     url: "https://www.behance.net/gallery/257573415/BIMO-App-Branding",
-    overviewImage: "/images/overview-bimo.png",
     modules: [
       img("b53588257573415.6b260f3576f34.png"),
       img("89392d257573415.6b260318574de.png"),
@@ -114,7 +113,7 @@ export const behanceProjects: BehanceProject[] = [
       img("5daf2c257573415.6b26031858c46.png"),
       img("b7b40b257573415.6b26031857bfa.png"),
       img("56c1f5257573415.6b260f3575f19.png"),
-      img("473b71257573415.6b260f3575b1c.png"),
+      img("742a72257573415.6b26b9fe3c0e6.png"),
       vimeo("https://player.vimeo.com/video/1239193776?background=1&autoplay=1&loop=1&muted=1&autopause=0&quality=2k", 3.4355),
       img("1a0c21257573415.6addc66a4af74.png"),
       img("d6664f257573415.6addc66a4e5c8.png"),
