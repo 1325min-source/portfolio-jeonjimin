@@ -85,7 +85,7 @@ export const behanceProjects: BehanceProject[] = [
       img("93bd54258494907.6af87a98d0f93.png"),
       img("0f5cf9258494907.6af8807796afe.png"),
       img("28ad17258494907.6b274bb16aad1.png"),
-      img("ad17b2258494907.6afa89989b075.png"),
+      img("84d522258494907.6b27612bcc600.png"),
       img("a2ec7e258494907.6b27430128da0.png"),
       img("26d40e258494907.6af8821e04869.png"),
       vimeo("https://player.vimeo.com/video/1246863260?background=1&autoplay=1&muted=1&loop=1&autopause=0&playsinline=1&dnt=1", 1.5000),
