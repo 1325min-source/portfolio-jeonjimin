@@ -67,7 +67,6 @@ export const behanceProjects: BehanceProject[] = [
     descriptionEn:
       "Sepya is a color cosmetics brand holding hues that do not fade but deepen with time.",
     url: "https://www.behance.net/gallery/258494907/Sepya-Branding",
-    overviewImage: "/images/overview-sepya.png",
     modules: [
       img("e7db5c258494907.6b26bdcbb8dd0.png"),
       img("3dcced258494907.6b272c8c79942.png"),
