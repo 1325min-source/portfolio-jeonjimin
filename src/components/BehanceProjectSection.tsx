@@ -25,10 +25,11 @@ export default function BehanceProjectSection({ project }: Props) {
               src={m.src}
               alt={`${project.title} — ${i + 1}`}
               loading="lazy"
-              className="w-full h-auto block"
+              className="w-full h-auto block relative"
+              style={{ marginTop: i === 0 ? 0 : -2 }}
             />
           ) : (
-            <div key={i} className="w-full" style={{ aspectRatio: m.ratio }}>
+            <div key={i} className="w-full relative" style={{ aspectRatio: m.ratio, marginTop: i === 0 ? 0 : -2 }}>
               <iframe
                 src={m.src}
                 className="w-full h-full border-0 block"
