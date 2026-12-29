@@ -55,8 +55,8 @@ export default function Home() {
         </section>
       ))}
 
-      {/* Behance project sections — order: BIMO → Neoul → Sepya */}
-      {["bimo", "neoul", "sepya"].map((id) => {
+      {/* Behance project sections — order: BIMO → Neoul → Sepya → Onstage */}
+      {["bimo", "neoul", "sepya", "onstage"].map((id) => {
         const project = behanceProjects.find((p) => p.id === id);
         return project ? (
           <BehanceProjectSection key={project.id} project={project} />
@@ -70,6 +70,7 @@ export default function Home() {
           { id: "bimo", label: "BIMO" },
           { id: "neoul", label: "Neoul" },
           { id: "sepya", label: "Sepya" },
+          { id: "onstage", label: "Onstage" },
         ]}
       />
     </main>

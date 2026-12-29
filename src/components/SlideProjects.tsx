@@ -40,12 +40,22 @@ const projects: Project[] = [
     role: "Branding",
     tools: "Figma, Illustrator\nAfter Effects",
   },
+  {
+    index: "04",
+    name: "Onstage",
+    nameKr: "(온스테이지)",
+    description: "실제 무대의 긴장감을 미리 경험하는\nXR 발표 연습 서비스",
+    period: "2026. 03-2026. 07",
+    team: "개인프로젝트",
+    role: "XR, UX/UI Design",
+    tools: "A-Frame, Blender\nFigma, JavaScript",
+  },
 ];
 
 export default function SlideProjects() {
   return (
     <div className="relative w-[1920px] h-[1080px] bg-[#f8f8f7] overflow-hidden px-[120px] py-[80px]">
-      {/* Title — Project with two dots above the "P" and (3) superscript */}
+      {/* Title — Project with two dots above the "P" and (4) superscript */}
       <div className="flex items-start mb-[60px]">
         <div className="relative">
           {/* Two dots above the "P" — horizontal pair like i-dots */}
@@ -58,7 +68,7 @@ export default function SlideProjects() {
           </span>
         </div>
         <span className="font-display text-[29px] font-medium text-[#707070] leading-[1] tracking-[-0.05em] ml-2 mt-2">
-          (3)
+          (4)
         </span>
       </div>
 
@@ -86,7 +96,7 @@ export default function SlideProjects() {
         {projects.map((p) => (
           <div
             key={p.index}
-            className="grid grid-cols-[80px_max-content_1fr_220px_200px_180px_200px] gap-x-8 items-center min-h-[224px]"
+            className="grid grid-cols-[80px_max-content_1fr_220px_200px_180px_200px] gap-x-8 items-center min-h-[168px]"
           >
             <span className="inline-block font-display text-[32px] font-bold text-[#a39c9d] leading-[45px] tracking-[-0.05em] border-b-[3px] border-[#a39c9d] pb-1 w-fit">
               {p.index}
